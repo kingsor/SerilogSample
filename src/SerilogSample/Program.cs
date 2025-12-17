@@ -2,6 +2,7 @@
 using Serilog;
 using Serilog.Core;
 using Serilog.Debugging;
+using SerilogSample.HostedServices;
 
 namespace SerilogSample
 {
@@ -30,6 +31,9 @@ namespace SerilogSample
             builder.Services.AddHttpContextAccessor();
             builder.Services.AddSingleton<ILogEventEnricher, HttpContextEnricher>();
 
+            builder.Services.AddHostedService<SampleHostedService>();
+            builder.Services.AddHostedService<WorkerService>();
+            builder.Services.AddHostedService<TimerHostedService>();
             builder.Services.AddOpenApi();
 
             var app = builder.Build();

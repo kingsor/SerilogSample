@@ -4,4 +4,5 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="SerilogSample/SerilogSample.csproj" />
+  <Project Path="WorkerServiceSample/WorkerServiceSample.csproj" />
 </Solution>

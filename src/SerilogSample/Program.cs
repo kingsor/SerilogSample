@@ -1,4 +1,5 @@
 
+using MassTransit;
 using Serilog;
 using Serilog.Core;
 using Serilog.Debugging;
@@ -34,6 +35,19 @@ namespace SerilogSample
             builder.Services.AddHostedService<SampleHostedService>();
             builder.Services.AddHostedService<WorkerService>();
             builder.Services.AddHostedService<TimerHostedService>();
+
+            builder.Services.AddMassTransit(x =>
+            {
+                x.AddConsumer<MessageConsumer>();
+
+                x.UsingRabbitMq((context, cfg) =>
+                {
+                    cfg.ConfigureEndpoints(context);
+                });
+            });
+
+            builder.Services.AddHostedService<PublisherService>();
+
             builder.Services.AddOpenApi();
 
             var app = builder.Build();

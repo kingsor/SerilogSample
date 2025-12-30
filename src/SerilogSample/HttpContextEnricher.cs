@@ -14,8 +14,6 @@ public class HttpContextEnricher(IHttpContextAccessor httpContextAccessor) : ILo
 
         if (httpContext is not null)
         {
-            //var userName = httpContext.User.Identity?.Name;
-
             var userName = "edoardo.inamo@example.com";
 
             if (!string.IsNullOrEmpty(userName))

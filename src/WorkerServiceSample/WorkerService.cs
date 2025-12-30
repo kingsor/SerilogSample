@@ -20,7 +20,7 @@ public class WorkerService : BackgroundService
                     _logger.LogInformation("Worker running at: {time}", DateTimeOffset.Now);
                 }
 
-                await Task.Delay(1000, stoppingToken);
+                await Task.Delay(4000, stoppingToken);
             }
         }
         catch (Exception ex)

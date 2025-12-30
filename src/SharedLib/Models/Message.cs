@@ -1,4 +1,4 @@
-﻿namespace SerilogSample.Models;
+﻿namespace SharedLib.Models;
 
 public class Message
 {

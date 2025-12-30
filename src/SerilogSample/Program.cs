@@ -38,8 +38,6 @@ namespace SerilogSample
 
             builder.Services.AddMassTransit(x =>
             {
-                x.AddConsumer<MessageConsumer>();
-
                 x.UsingRabbitMq((context, cfg) =>
                 {
                     cfg.ConfigureEndpoints(context);

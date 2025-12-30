@@ -4,5 +4,6 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="SerilogSample/SerilogSample.csproj" />
+  <Project Path="SharedLib/SharedLib.csproj" Id="fcd45d88-4985-4b8d-84d5-9da2fe35b482" />
   <Project Path="WorkerServiceSample/WorkerServiceSample.csproj" />
 </Solution>

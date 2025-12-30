@@ -1,5 +1,5 @@
 ﻿using MassTransit;
-using SerilogSample.Models;
+using SharedLib.Models;
 
 namespace SerilogSample.HostedServices;
 

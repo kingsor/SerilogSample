@@ -5,7 +5,7 @@ public sealed class SampleHostedService : IHostedLifecycleService
     // example about .NET Generic Host lifecycle events
     // https://learn.microsoft.com/en-us/dotnet/core/extensions/generic-host?tabs=appbuilder
 
-    private readonly ILogger _logger;
+    private readonly ILogger<SampleHostedService> _logger;
 
     public SampleHostedService(
         ILogger<SampleHostedService> logger,

@@ -3,8 +3,8 @@
     <File Path="../.github/copilot-instructions.md" />
     <File Path=".editorconfig" />
   </Folder>
-  <Project Path="../../../../../../../../Projects/000-A-Neetpiq-Projects/Serilog/SerilogSample/src/SerilogSample/SerilogSample.csproj" />
-  <Project Path="../../../../../../../../Projects/000-A-Neetpiq-Projects/Serilog/SerilogSample/src/SharedLib/SharedLib.csproj" Id="fcd45d88-4985-4b8d-84d5-9da2fe35b482" />
-  <Project Path="../../../../../../../../Projects/000-A-Neetpiq-Projects/Serilog/SerilogSample/src/WorkerServiceSample/WorkerServiceSample.csproj" />
-  <Project Path="../../../../../../../../Projects/000-A-Neetpiq-Projects/Serilog/SerilogSample/src/WpfSampleApp/WpfSampleApp.csproj" Id="8583927e-362c-4dec-ad66-303c3243de0f" />
+  <Project Path="SerilogSample/SerilogSample.csproj" />
+  <Project Path="SharedLib/SharedLib.csproj" Id="fcd45d88-4985-4b8d-84d5-9da2fe35b482" />
+  <Project Path="WorkerServiceSample/WorkerServiceSample.csproj" />
+  <Project Path="WpfSampleApp/WpfSampleApp.csproj" Id="8583927e-362c-4dec-ad66-303c3243de0f" />
 </Solution>

@@ -10,6 +10,14 @@
     <PackageReference Include="MassTransit" Version="9.1.1" />
     <PackageReference Include="MassTransit.RabbitMQ" Version="9.1.1" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.8" />
+    <!--
+      It looks like the SerilogSample.csproj doesn't currently include the Microsoft.OpenApi package, 
+      and GitHub Copilot has suggested adding Microsoft.OpenApi version 2.7.5. 
+      It seems like the existing version, 2.0.0, is vulnerable and might be indirectly referenced 
+      via Microsoft.AspNetCore.OpenApi. 
+      I need to add an explicit PackageReference for Microsoft.OpenApi to override that.
+    -->
+    <PackageReference Include="Microsoft.OpenApi" Version="2.7.5" />
     <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
     <PackageReference Include="Serilog.Enrichers.Environment" Version="3.0.1" />
     <PackageReference Include="Serilog.Enrichers.Process" Version="3.0.0" />

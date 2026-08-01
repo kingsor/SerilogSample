@@ -1,5 +1,4 @@
-﻿
-namespace SerilogSample.HostedServices;
+﻿namespace SerilogSample.HostedServices;
 
 public sealed class TimerHostedService : IHostedService, IAsyncDisposable
 {
@@ -34,7 +33,7 @@ public sealed class TimerHostedService : IHostedService, IAsyncDisposable
             count);
     }
 
-    public Task StopAsync(CancellationToken stoppingToken)
+    public Task StopAsync(CancellationToken cancellationToken)
     {
         _logger.LogInformation(
             "{Service} is stopping.", nameof(TimerHostedService));

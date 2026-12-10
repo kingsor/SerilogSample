@@ -1,5 +1,6 @@
 
 using MassTransit;
+using Scalar.AspNetCore;
 using Serilog;
 using Serilog.Core;
 using Serilog.Debugging;
@@ -47,19 +48,17 @@ namespace SerilogSample
             builder.Services.AddHostedService<PublisherService>();
 
             builder.Services.AddOpenApi();
+            builder.Services.AddProblemDetails();
 
             var app = builder.Build();
 
-            // Configure the HTTP request pipeline.
+            app.UseExceptionHandler();
+            app.UseStatusCodePages();
 
             app.UseHttpsRedirection();
 
-            app.MapOpenApi();
-
-            app.UseSwaggerUI(options =>
-            {
-                options.SwaggerEndpoint("/openapi/v1.json", app.Environment.ApplicationName);
-            });
+            app.MapOpenApi();                 // /openapi/v1.json
+            app.MapScalarApiReference();      // /scalar
 
             app.UseRouting();
 
